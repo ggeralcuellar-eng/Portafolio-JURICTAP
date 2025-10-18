@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jurictap - Nosotros</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <style>
+    :root {
+      --primary-color: #d4a017;
+      --text-color: #2c2c2c;
+      --bg-color: #fdfcf9;
+      --muted-text: #7c7c7c;
+      --radius: 14px;
+      --transition: all 0.3s ease;
+    }
+
+    body {
+      background-color: var(--bg-color);
+      font-family: "Inter", "Segoe UI", sans-serif;
+      color: var(--text-color);
+      line-height: 1.7;
+      margin: 0;
+      padding: 0;
+      opacity: 0;
+      animation: fadeIn 0.8s ease forwards;
+    }
+
+    @keyframes fadeIn {
+      to { opacity: 1; }
+    }
+
+    main {
+      max-width: 850px;
+      margin: 60px auto;
+      padding: 40px 30px;
+      background: white;
+      border-radius: var(--radius);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 2.3rem;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      color: var(--primary-color);
+      margin-bottom: 8px;
+    }
+
+    h2 {
+      text-align: center;
+      font-size: 1.1rem;
+      color: var(--muted-text);
+      margin-bottom: 40px;
+      font-weight: 500;
+    }
+
+    h3.section-title {
+      font-size: 1.2rem;
+      font-weight: 600;
+      margin-top: 50px;
+      margin-bottom: 15px;
+      color: var(--primary-color);
+      position: relative;
+    }
+
+    h3.section-title::after {
+      content: "";
+      display: block;
+      width: 45px;
+      height: 3px;
+      background: var(--primary-color);
+      border-radius: 10px;
+      margin-top: 6px;
+    }
+
+    p {
+      text-align: justify;
+      margin-bottom: 18px;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    section {
+      padding: 10px 0;
+      transition: var(--transition);
+    }
+
+    section:hover {
+      transform: translateY(-2px);
+    }
+
+    nav {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    nav .btn {
+      border-radius: 8px;
+      font-weight: 500;
+      transition: var(--transition);
+    }
+
+    nav .btn-warning {
+      background-color: var(--primary-color);
+      border: none;
+      color: #fff;
+    }
+
+    nav .btn-warning:hover {
+      background-color: #b88b14;
+    }
+
+    @media (max-width: 768px) {
+      main {
+        padding: 25px 20px;
+      }
+
+      h1 {
+        font-size: 1.8rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <main>
+    <h1>Jurictap</h1>
+    <h2>Nosotros</h2>
+
+    
+
+    <section>
+      <h3 class="section-title">Resumen</h3>
+      <p>
+        Jurictap busca mejorar los servicios jurídicos mediante una aplicación móvil que ofrecerá consultas básicas, como preguntas frecuentes, atendidas por un asesor virtual impulsado por inteligencia artificial.
+        Además, brindará la posibilidad de recibir asesoría en tiempo real por parte de abogados profesionales y pasantes.
+        Su objetivo principal es facilitar los servicios legales de manera asequible, confiable y segura para todas las personas.
+        La metodología se enfocará en los requisitos funcionales y no funcionales del sistema.
+      </p>
+      <p>
+        Con este proyecto, se espera mitigar los procesos legales largos, lentos y costosos, ofreciendo facilidad, agilidad y una comunicación directa entre asesor y usuario.
+      </p>
+    </section>
+
+    <section>
+      <h3 class="section-title">Pregunta Problema</h3>
+      <p>
+        ¿Cómo podemos mejorar los servicios jurídicos a través de una aplicación para dispositivos móviles?
+      </p>
+    </section>
+
+    <section>
+      <h3 class="section-title">Objetivo General</h3>
+      <p>
+        Crear una aplicación móvil de asesoría jurídica que brinde atención virtual con la colaboración de profesionales y pasantes, con el fin de ofrecer servicios legales de manera accesible, confiable y segura para todo tipo de usuarios.
+      </p>
+    </section>
+
+    <section>
+      <h3 class="section-title">Justificación</h3>
+      <p>
+        En la actualidad, los procesos jurídicos suelen ser complejos, costosos y difíciles de comprender para quienes no poseen formación en derecho.
+        Este proyecto busca ofrecer un servicio jurídico seguro y confiable que conecte profesionales del derecho con usuarios en tiempo real, mediante una aplicación móvil que facilite la orientación y gestión de asuntos legales.
+        De esta manera, se pretende generar oportunidades y mejorar el acceso a la justicia para todo tipo de personas.
+      </p>
+    </section>
+  </main>
+
+</body>
+</html>
